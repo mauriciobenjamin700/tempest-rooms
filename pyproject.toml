@@ -25,9 +25,10 @@ classifiers = [
 ]
 # No upper bounds: a cap here caps every consumer's lock. The package itself is
 # stdlib only; tempest-common brings the constant-time comparison of the
-# resume token and the lazy package root. No extra.
+# resume token, the lazy package root and, from 0.7.1, `spawn_background`.
+# No extra.
 dependencies = [
-    "tempest-common>=0.6.0",
+    "tempest-common>=0.7.1",
 ]
 
 [project.urls]

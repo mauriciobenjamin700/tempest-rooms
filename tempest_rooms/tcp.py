@@ -42,6 +42,8 @@ import struct
 from ssl import SSLContext
 from typing import Any, Final
 
+from tempest_common.lifecycle import spawn_background
+
 from tempest_rooms._codec import decode_message
 from tempest_rooms._delivery import CLOSE_TIMEOUT_SECONDS
 from tempest_rooms._server import LiveConnections, RoomServer, hang_up, let_go
@@ -348,7 +350,9 @@ async def serve_game_rooms_tcp(
                 raw.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
         peer = TCPRoomPeer(writer, drain_timeout=drain_timeout)
         session = RoomSession(registry, peer, client_key=client_key)
-        pinger = asyncio.create_task(_ping(peer, heartbeat_seconds))
+        pinger = spawn_background(
+            _ping(peer, heartbeat_seconds), label="tempest-rooms ping"
+        )
         try:
             await peer.send_json(hello_message(registry, heartbeat_seconds))
             while True:
@@ -438,14 +442,24 @@ async def _dispatch(session: RoomSession, kind: int, payload: bytes) -> None:
 async def _ping(peer: TCPRoomPeer, interval: float) -> None:
     """Ping the client every ``interval`` seconds until cancelled.
 
+    A write that fails because the connection is going away ends the pings
+    quietly: the read loop is the one that reports the drop. Any other failure
+    goes up, to be logged under the label of the task.
+
     Args:
         peer (TCPRoomPeer): The connection.
         interval (float): Seconds between pings.
+
+    Raises:
+        Exception: Whatever the write raised with the connection still open.
     """
-    with contextlib.suppress(Exception):
+    try:
         while True:
             await asyncio.sleep(interval)
             await peer.send_json(ping_message())
+    except Exception:
+        if not peer.writer.is_closing():
+            raise
 
 
 __all__: list[str] = [

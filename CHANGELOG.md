@@ -6,6 +6,24 @@ o [SemVer](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+### Corrigido
+
+- A tarefa que libera o lugar de quem caiu, no fim do
+  `reconnect_grace_seconds`, fica referenciada até terminar. Com
+  `send_timeout=None` e um jogador que nunca acabava de receber o `player_left`,
+  o coletor de lixo a destruía no meio
+  (`tests/rooms/test_background_tasks.py`).
+- Uma falha inesperada nela ou no `ping` do servidor TCP sai em `ERROR` no logger
+  `tempest_common.lifecycle`, com o rótulo `tempest-rooms grace window` ou
+  `tempest-rooms ping`. Antes, a primeira aparecia como "Task exception was never
+  retrieved", e a do `ping` não aparecia. Conexão que caiu não gera linha
+  nenhuma (`tests/rooms/test_background_tasks.py`).
+
+### Alterado
+
+- Piso `tempest-common>=0.7.1`, a primeira versão no PyPI com o
+  `spawn_background`.
+
 ## [0.1.0] — 2026-12-24
 
 Primeira versão. O núcleo do servidor de salas veio do

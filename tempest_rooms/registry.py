@@ -25,6 +25,7 @@ from collections.abc import Awaitable, Callable
 from dataclasses import dataclass, field
 from typing import Any, Final, Protocol
 
+from tempest_common.lifecycle import spawn_background
 from tempest_common.security.constant_time import constant_time_equal
 
 from tempest_rooms._delivery import (
@@ -657,7 +658,9 @@ class RoomRegistry:
                 changed = self._remove(room, member)
             else:
                 changed = None
-                member.grace_task = asyncio.create_task(self._expire(room, member))
+                member.grace_task = spawn_background(
+                    self._expire(room, member), label="tempest-rooms grace window"
+                )
         if grace <= 0:
             await self._announce_removal(room, member, changed)
             return

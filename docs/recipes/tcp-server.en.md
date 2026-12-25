@@ -81,6 +81,12 @@ What it does on every connection:
 - refuses an unknown frame kind or invalid JSON with `error` (`bad_request`),
   without closing.
 
+The `ping` and the reconnection window run in the background. If one of them
+fails for a reason other than the connection dropping, the error is logged at
+`ERROR` by the `tempest_common.lifecycle` logger, labelled `tempest-rooms ping`
+or `tempest-rooms grace window`. The cases are in
+`tests/rooms/test_background_tasks.py`.
+
 Raw TCP has no close code, so the server tries to say why first with
 `{"type": "close", "code": ..., "reason": ...}`, in two cases: `4409` when the
 player came back on another connection, `4429` when this one used up its

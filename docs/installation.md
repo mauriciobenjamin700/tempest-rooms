@@ -20,7 +20,7 @@ Python 3.12 ou mais novo.
 
 | Pacote | Para quê |
 | --- | --- |
-| `tempest-common` | a comparação em tempo constante do `resume_token` e a raiz preguiçosa do pacote |
+| `tempest-common` | a comparação em tempo constante do `resume_token`, as tarefas em segundo plano e a raiz preguiçosa do pacote |
 
 O resto é a stdlib (`asyncio`, `socket`, `struct`). Não há extra.
 

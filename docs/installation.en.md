@@ -20,7 +20,7 @@ Python 3.12 or newer.
 
 | Package | What for |
 | --- | --- |
-| `tempest-common` | the constant-time comparison of the `resume_token` and the lazy package root |
+| `tempest-common` | the constant-time comparison of the `resume_token`, the background tasks and the lazy package root |
 
 The rest is the stdlib (`asyncio`, `socket`, `struct`). There is no extra.
 
