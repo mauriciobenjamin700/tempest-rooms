@@ -6,6 +6,8 @@ o [SemVer](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+## [0.1.1] — 2026-12-25
+
 ### Corrigido
 
 - A tarefa que libera o lugar de quem caiu, no fim do
