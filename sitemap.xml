@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/from-sdk/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/from-sdk/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/from-sdk/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/installation/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/installation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/installation/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/limits/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/limits/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/limits/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/protocol/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/protocol/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/protocol/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/reference/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/reference/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/transport/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/transport/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/transport/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/recipes/tcp-server/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/recipes/tcp-server/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/recipes/tcp-server/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/reference/errors/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/reference/errors/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/errors/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/reference/rooms/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/reference/rooms/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/rooms/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/reference/session/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/reference/session/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/session/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/reference/tcp/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/reference/tcp/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/tcp/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/from-sdk/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/from-sdk/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/from-sdk/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/installation/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/installation/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/installation/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/limits/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/limits/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/limits/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/protocol/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/protocol/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/protocol/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/reference/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/transport/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/transport/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/transport/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/recipes/tcp-server/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/recipes/tcp-server/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/recipes/tcp-server/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/errors/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/errors/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/reference/errors/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/rooms/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/rooms/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/reference/rooms/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/session/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/session/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/reference/session/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/tcp/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-rooms/en/reference/tcp/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-rooms/reference/tcp/"/>
+    </url>
+</urlset>
