@@ -1134,6 +1134,11 @@ shows how to pick the values.</p>
 <li>refuses an unknown frame kind or invalid JSON with <code>error</code> (<code>bad_request</code>),
   without closing.</li>
 </ul>
+<p>The <code>ping</code> and the reconnection window run in the background. If one of them
+fails for a reason other than the connection dropping, the error is logged at
+<code>ERROR</code> by the <code>tempest_common.lifecycle</code> logger, labelled <code>tempest-rooms ping</code>
+or <code>tempest-rooms grace window</code>. The cases are in
+<code>tests/rooms/test_background_tasks.py</code>.</p>
 <p>Raw TCP has no close code, so the server tries to say why first with
 <code>{"type": "close", "code": ..., "reason": ...}</code>, in two cases: <code>4409</code> when the
 player came back on another connection, <code>4429</code> when this one used up its

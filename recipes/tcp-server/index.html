@@ -1132,6 +1132,11 @@ escolher os valores.</p>
 <li>recusa um tipo de frame desconhecido ou um JSON inválido com <code>error</code>
   (<code>bad_request</code>), sem fechar.</li>
 </ul>
+<p>O <code>ping</code> e a janela de reconexão rodam em segundo plano. Se um deles falhar por
+um motivo que não seja a queda da conexão, o erro sai em <code>ERROR</code> no logger
+<code>tempest_common.lifecycle</code>, com o rótulo <code>tempest-rooms ping</code> ou
+<code>tempest-rooms grace window</code>. Os casos estão em
+<code>tests/rooms/test_background_tasks.py</code>.</p>
 <p>TCP cru não tem código de fechamento, então o servidor tenta avisar antes com
 <code>{"type": "close", "code": ..., "reason": ...}</code>, em dois casos: <code>4409</code> quando o
 jogador voltou por outra conexão, <code>4429</code> quando ela esgotou os
