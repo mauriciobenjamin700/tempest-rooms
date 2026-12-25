@@ -88,7 +88,7 @@ if TYPE_CHECKING:
     from tempest_rooms.tcp import read_frame as read_frame
     from tempest_rooms.tcp import serve_game_rooms_tcp as serve_game_rooms_tcp
 
-__version__: str = "0.1.0"
+__version__: str = "0.1.1"
 
 _LAZY_ATTRIBUTES: dict[str, str] = {
     "AlreadyInRoomError": "tempest_rooms.errors",

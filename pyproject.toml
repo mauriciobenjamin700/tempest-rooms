@@ -1,6 +1,6 @@
 [project]
 name = "tempest-rooms"
-version = "0.1.0"
+version = "0.1.1"
 description = "Framework-free multiplayer game rooms: a relay server over raw TCP with room codes, host election, reconnection, rate limits and binary or JSON relay. Runs in a plain asyncio program."
 readme = "README.md"
 requires-python = ">=3.12"
