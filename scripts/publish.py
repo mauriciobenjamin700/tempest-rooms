@@ -84,6 +84,7 @@ SMOKE_CHECK: str = (
     "assert callable(serve_game_rooms_tcp); "
     "assert not {'fastapi', 'starlette', 'sqlalchemy', 'alembic'} "
     "& {n.split('.')[0] for n in sys.modules}, 'framework imported'; "
+    "assert 'site-packages' in m.__file__, f'smoke imported {m.__file__}'; "
     "print('Smoke OK - version =', m.__version__)"
 )
 """Base-install smoke: no extra installed, and no framework gets imported."""
@@ -541,7 +542,8 @@ def step_smoke(release: Release) -> None:
     The base dependencies come from a hashed export of ``uv.lock`` installed
     with ``--require-hashes``, and the wheel goes in with ``--no-deps``: the
     smoke imports only code whose bytes the reviewed lock records, not
-    whatever PyPI resolves the floors to on the day.
+    whatever PyPI resolves the floors to on the day. ``python -I`` keeps the
+    checkout, which is the working directory, out of ``sys.path``.
 
     Args:
         release (Release): The release being published.
@@ -594,7 +596,7 @@ def step_smoke(release: Release) -> None:
                 str(wheel),
             ],
         )
-        run(release, [python, "-c", SMOKE_CHECK])
+        run(release, [python, "-I", "-c", SMOKE_CHECK])
 
 
 def step_upload(release: Release) -> None:
